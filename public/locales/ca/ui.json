@@ -1647,5 +1647,9 @@
   "Modified date": "Data de modificació",
   "Size": "Mida",
   "Ascending": "Ascendent",
-  "Descending": "Descendent"
+  "Descending": "Descendent",
+  "Share": "Comparteix",
+  "Download all": "Baixa-ho tot",
+  "Your file is ready": "El fitxer està a punt",
+  "Your files are ready": "Els fitxers estan a punt"
 }

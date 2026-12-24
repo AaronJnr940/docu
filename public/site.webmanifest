@@ -4,8 +4,8 @@
     "description": "Free online PDF tools - Privacy-first PDF toolkit that works 100% in your browser",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#222222",
-    "theme_color": "#4f46e5",
+    "background_color": "#0f1114",
+    "theme_color": "#2a4787",
     "orientation": "portrait-primary",
     "icons": [
         {

@@ -1647,5 +1647,9 @@
   "Modified date": "Дата изменения",
   "Size": "Размер",
   "Ascending": "По возрастанию",
-  "Descending": "По убыванию"
+  "Descending": "По убыванию",
+  "Share": "Поделиться",
+  "Download all": "Скачать все",
+  "Your file is ready": "Ваш файл готов",
+  "Your files are ready": "Ваши файлы готовы"
 }

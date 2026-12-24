@@ -1647,5 +1647,9 @@
   "Modified date": "修改日期",
   "Size": "大小",
   "Ascending": "升序",
-  "Descending": "降序"
+  "Descending": "降序",
+  "Share": "分享",
+  "Download all": "全部下载",
+  "Your file is ready": "您的文件已准备好",
+  "Your files are ready": "您的所有文件已准备好"
 }

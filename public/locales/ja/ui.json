@@ -1647,5 +1647,9 @@
   "Modified date": "更新日時",
   "Size": "サイズ",
   "Ascending": "昇順",
-  "Descending": "降順"
+  "Descending": "降順",
+  "Share": "共有",
+  "Download all": "すべてダウンロード",
+  "Your file is ready": "ファイルの準備ができました",
+  "Your files are ready": "すべてのファイルの準備ができました"
 }

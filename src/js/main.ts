@@ -82,6 +82,8 @@ const init = async () => {
     return;
   }
 
+  const isPhoneScreen = window.matchMedia('(max-width: 639px)').matches;
+
   if (__SIMPLE_MODE__) {
     const hideBrandingSections = () => {
       const heroSection = document.getElementById('hero-section');
@@ -138,11 +140,13 @@ const init = async () => {
         (divider as HTMLElement).style.display = 'none';
       });
 
-      const brandName = __BRAND_NAME__ || 'BentoPDF';
-      document.title = trText('{{brandName}} - {{title}}', {
-        brandName,
-        title: t('simpleMode.title'),
-      });
+      if (document.getElementById('tool-grid')) {
+        const brandName = __BRAND_NAME__ || 'BentoPDF';
+        document.title = trText('{{brandName}} - {{title}}', {
+          brandName,
+          title: t('simpleMode.title'),
+        });
+      }
 
       const toolsHeader = document.getElementById('tools-header');
       if (toolsHeader) {
@@ -328,7 +332,13 @@ const init = async () => {
     let collapsedCategories: string[] = [];
     try {
       const stored = getStoredItem('collapsedCategories');
-      if (stored) collapsedCategories = JSON.parse(stored);
+      if (stored) {
+        collapsedCategories = JSON.parse(stored);
+      } else if (isPhoneScreen) {
+        collapsedCategories = categories
+          .map((category) => category.name)
+          .filter((name) => name !== 'Popular Tools');
+      }
     } catch {
       removeStoredItem('collapsedCategories');
     }
@@ -1089,7 +1099,9 @@ const init = async () => {
     'compact-mode-toggle'
   ) as HTMLInputElement;
 
-  const savedCompactMode = getStoredItem('compactMode') === 'true';
+  const storedCompactMode = getStoredItem('compactMode');
+  const savedCompactMode =
+    storedCompactMode === null ? isPhoneScreen : storedCompactMode === 'true';
   if (compactModeToggle) {
     compactModeToggle.checked = savedCompactMode;
   }

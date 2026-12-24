@@ -10147,5 +10147,29 @@
       "logic/page-dimensions-page.ts"
     ],
     "fileCount": 1
+  },
+  "Download all": {
+    "files": [
+      "utils\\save-sheet.ts"
+    ],
+    "fileCount": 1
+  },
+  "Share": {
+    "files": [
+      "utils\\save-sheet.ts"
+    ],
+    "fileCount": 1
+  },
+  "Your file is ready": {
+    "files": [
+      "utils\\save-sheet.ts"
+    ],
+    "fileCount": 1
+  },
+  "Your files are ready": {
+    "files": [
+      "utils\\save-sheet.ts"
+    ],
+    "fileCount": 1
   }
 }

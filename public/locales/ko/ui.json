@@ -1647,5 +1647,9 @@
   "Modified date": "수정한 날짜",
   "Size": "크기",
   "Ascending": "오름차순",
-  "Descending": "내림차순"
+  "Descending": "내림차순",
+  "Share": "공유",
+  "Download all": "모두 다운로드",
+  "Your file is ready": "파일이 준비되었습니다",
+  "Your files are ready": "파일들이 준비되었습니다"
 }

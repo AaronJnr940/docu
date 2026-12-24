@@ -1,3 +1,4 @@
+import { offerSave as downloadFile } from '../utils/save-sheet.js';
 import { PDFDocument, PDFName } from 'pdf-lib';
 import { createIcons, icons } from 'lucide';
 import { loadPdfWithPasswordPrompt } from '../utils/password-prompt.js';
@@ -51,15 +52,6 @@ function showAlert(
       if (callback) callback();
     });
   }
-}
-
-function downloadFile(blob: Blob, filename: string) {
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = filename;
-  a.click();
-  URL.revokeObjectURL(url);
 }
 
 function updateFileDisplay() {

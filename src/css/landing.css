@@ -1,17 +1,17 @@
 body.lp {
-  --lp-bg: #222222;
-  --lp-bg-2: #2a2a2a;
-  --lp-bg-3: #383838;
-  --lp-well: #222222;
+  --lp-bg: #0f1114;
+  --lp-bg-2: #17191e;
+  --lp-bg-3: #24272e;
+  --lp-well: #0f1114;
   --lp-line: rgba(255, 255, 255, 0.1);
   --lp-line-2: rgba(255, 255, 255, 0.2);
   --lp-text: #f3f3f1;
   --lp-text-2: #b4b4b0;
   --lp-dim: #8d8d89;
-  --lp-accent: #6366f1;
-  --lp-accent-hover: #4f46e5;
-  --lp-accent-2: #818cf8;
-  --lp-accent-3: #a5b4fc;
+  --lp-accent: #3558a8;
+  --lp-accent-hover: #2a4787;
+  --lp-accent-2: #7c9bdc;
+  --lp-accent-3: #a9bfe8;
   --lp-white: #f4f4f1;
   --lp-display: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
   --lp-mono:
@@ -22,7 +22,7 @@ body.lp {
 }
 
 body.lp ::selection {
-  background: rgba(99, 102, 241, 0.45);
+  background: rgba(53, 88, 168, 0.45);
   color: #fff;
 }
 
@@ -54,7 +54,7 @@ body.lp ::selection {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(34, 34, 34, 0.86);
+  background: rgba(15, 17, 20, 0.86);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--lp-line);
@@ -522,7 +522,7 @@ body.lp ::selection {
   pointer-events: none;
   background: radial-gradient(
     50% 42% at 50% 0%,
-    rgba(99, 102, 241, 0.16),
+    rgba(53, 88, 168, 0.16),
     transparent 70%
   );
 }
@@ -585,7 +585,7 @@ body.lp ::selection {
 .lp-hero-bg i:nth-child(5) {
   left: calc(50% - 28px - 168px);
   top: 392px;
-  background: rgba(99, 102, 241, 0.16);
+  background: rgba(53, 88, 168, 0.16);
 }
 
 .lp-hero-bg i:nth-child(6) {
@@ -1117,7 +1117,7 @@ body.lp ::selection {
 
 .lp-input:focus {
   border-color: var(--lp-accent);
-  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+  box-shadow: 0 0 0 4px rgba(53, 88, 168, 0.18);
 }
 
 .lp-search-right {
@@ -1179,7 +1179,7 @@ body.lp ::selection {
 }
 
 .lp #tool-grid {
-  --tile-fg: #a5b4fc;
+  --tile-fg: #a9bfe8;
 }
 
 .lp #tool-grid > .is-cat-edit-annotate {
@@ -1438,7 +1438,7 @@ body.lp ::selection {
   pointer-events: none;
   background: radial-gradient(
     60% 70% at 50% 110%,
-    rgba(99, 102, 241, 0.28),
+    rgba(53, 88, 168, 0.28),
     transparent 70%
   );
 }
@@ -1836,7 +1836,7 @@ body.lp ::selection {
 .lp #shortcuts-modal > div {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
-  background: rgb(45, 45, 45);
+  background: rgb(26, 29, 34);
   box-shadow:
     0 0 0 0.5px rgba(0, 0, 0, 0.12),
     0 24px 60px rgba(0, 0, 0, 0.35),
@@ -1889,7 +1889,7 @@ body.lp ::selection {
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 10px;
-  background: rgb(34, 34, 34);
+  background: rgb(15, 17, 20);
 }
 
 .lp #shortcuts-tab-btn,
@@ -1931,7 +1931,7 @@ body.lp ::selection {
   height: 38px;
   border: 1px solid var(--lp-line-2);
   border-radius: 8px;
-  background: rgb(34, 34, 34);
+  background: rgb(15, 17, 20);
   font-size: 13.5px;
   color: var(--lp-text);
   transition:
@@ -1941,7 +1941,7 @@ body.lp ::selection {
 
 .lp #shortcut-search:focus {
   border-color: var(--lp-accent);
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+  box-shadow: 0 0 0 3px rgba(53, 88, 168, 0.18);
   outline: none;
 }
 
@@ -1951,9 +1951,9 @@ body.lp ::selection {
 
 .lp #shortcuts-tab-content > div:nth-child(2) {
   padding: 12px 14px;
-  border: 1px solid rgba(129, 140, 248, 0.25);
+  border: 1px solid rgba(124, 155, 220, 0.25);
   border-radius: 10px;
-  background: rgba(99, 102, 241, 0.08);
+  background: rgba(53, 88, 168, 0.08);
 }
 
 .lp #shortcuts-tab-content > div:nth-child(2) p {
@@ -1978,7 +1978,7 @@ body.lp ::selection {
   padding: 10px 12px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 10px;
-  background: rgb(34, 34, 34);
+  background: rgb(15, 17, 20);
   transition:
     background-color 0.15s,
     border-color 0.15s;
@@ -2005,14 +2005,14 @@ body.lp ::selection {
   height: 30px;
   border: 1px solid var(--lp-line-2);
   border-radius: 6px;
-  background: rgb(45, 45, 45);
+  background: rgb(26, 29, 34);
   font-size: 12px;
   color: var(--lp-text);
 }
 
 .lp #shortcuts-list .shortcut-input:focus {
   border-color: var(--lp-accent);
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+  box-shadow: 0 0 0 3px rgba(53, 88, 168, 0.18);
 }
 
 .lp #preferences-tab-content h4 {
@@ -2026,7 +2026,7 @@ body.lp ::selection {
   padding: 14px 16px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 10px;
-  background: rgb(34, 34, 34);
+  background: rgb(15, 17, 20);
 }
 
 .lp #preferences-tab-content .bg-gray-900 label:first-child,
@@ -2043,7 +2043,7 @@ body.lp ::selection {
 
 .lp #preferences-tab-content a.bg-gray-900:hover {
   background: rgba(255, 255, 255, 0.11);
-  border-color: rgba(129, 140, 248, 0.4);
+  border-color: rgba(124, 155, 220, 0.4);
 }
 
 .lp #preferences-tab-content a.bg-gray-900:hover svg {

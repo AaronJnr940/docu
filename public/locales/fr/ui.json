@@ -1647,5 +1647,9 @@
   "Modified date": "Date de modification",
   "Size": "Taille",
   "Ascending": "Croissant",
-  "Descending": "Décroissant"
+  "Descending": "Décroissant",
+  "Share": "Partager",
+  "Download all": "Tout télécharger",
+  "Your file is ready": "Votre fichier est prêt",
+  "Your files are ready": "Vos fichiers sont prêts"
 }

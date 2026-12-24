@@ -1,3 +1,4 @@
+import { offerSave as downloadFile } from '../utils/save-sheet.js';
 import { PDFDocument } from 'pdf-lib';
 import * as pdfjsLib from 'pdfjs-dist';
 import { createIcons, icons } from 'lucide';
@@ -53,15 +54,6 @@ function showAlert(
       if (cb) cb();
     });
   }
-}
-
-function downloadFile(blob: Blob, filename: string) {
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = filename;
-  a.click();
-  URL.revokeObjectURL(url);
 }
 
 function updateFileDisplay() {
