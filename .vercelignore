@@ -68,3 +68,4 @@ bentopdf-pymupdf-wasm/
 /api
 /docs
 /chart
+.vercel
