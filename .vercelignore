@@ -66,6 +66,5 @@ bentopdf-pymupdf-wasm/
 
 # Not needed for the DOCU build
 /api
-/docs
 /chart
 .vercel
